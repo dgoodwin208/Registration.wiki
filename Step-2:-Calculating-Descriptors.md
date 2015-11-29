@@ -8,4 +8,7 @@ fullfile(params.INPUTDIR,sprintf('sample%dround%d_%s.tif',sample_num,run_num,par
 
 ### Enter a lot.
 
-Typing 
+### Output
+The descriptors will output a file that is named for the x_y_width_height.mat of the subvolume processed:
+
+739-924_1-208
