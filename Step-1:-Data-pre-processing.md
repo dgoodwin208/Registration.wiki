@@ -1,4 +1,3 @@
-Step 1:
 
 We suggest using FIJI's rotate feature to get things approximate, and either FIJI's crop tool or the given crop_sample.m file included in the repository. The upside to using the crop_sample.m code is that does not actually damage the original file.
 
