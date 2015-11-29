@@ -1,3 +1,0 @@
-### Enter a lot.
-
-Typing 
