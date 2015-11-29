@@ -21,7 +21,7 @@ Data format is also important. This module was developed using 3D 16-bit, monoch
 
 The pipeline has six primary components. Each step is explained as a tutorial below.
 
-1. It is up the user to give a best effort of cropping, zooming and rotating the various experiments by hand.
+1. It is up the user to give a best effort of cropping, zooming and rotating the various experiments by hand, then placing the data into the folder in the right format
 2. The images volume is partitioned into subvolumes for parallelization and robustness checking in later steps. 
 3. Keypoints and feature descriptors are calculated per subvolume
 4. Correspondence calculations per subvolume
@@ -29,14 +29,33 @@ The pipeline has six primary components. Each step is explained as a tutorial be
 6. Non-linear transform applied across the entire sample using the validated correspondences
 
 
-### Step 1:
-We suggest using FIJI's crop and rotate feature
+### Step 1: 
+We suggest using FIJI's rotate feature to get things approximate, and either FIJI's crop tool or the given `crop_sample.m` file included in the repository. The upside to using the `crop_sample.m` code is that does not actually damage the original file. 
+
+add wiki_img_rotcrop
+
+using `FIJI Image > Transform > fghfdgh` and `Image > Crop`
+
+Once you are done, place the results in your DATA folder in the following format
+
+'DATA/sample[number]round[number]_[dataname].tif'
+
+So in the example of our experiments in [`Murray et al 2015`](http://www.google.com), our files looked like `../../input/sample7sample18_Lectin.tif` If this naming method is prohibitive to your use of the system, please [File an issue](http://www.google.com) to bump it up the processing queue.
+
+Note that:
+* The images do not need to be the same size
+* Be sure to add the Registration code folder (and nested subfolders) to your MATLAB path.
 
 
-Iage
-### Step 2: 
 
-Each subvolume then identifies distinguishable keypoints using a 3D Harris Corner Detector [3]  and uses a 3D modification of SIFT [4] to create a descriptor vector associated with the keypoint. The third step is that each subvolume of the experiment to be warped searches for corresponding keypoints in the appropriate subvolume in the reference experiment using the SIFT metric for measuring similarity between descriptors. The fourth step is that the keypoint correspondences are validated via calculating affine transformations of random subsets of 4 corresponding keypoints, and the number of inliers of the resulting transformation assessed by a pixel distance threshold of 1.5. Each time a pair of corresponding points is counted as an inlier, it receives a vote, and the correspondence pairs with at least 80% of the votes of the highest voted pair are kept as legitimate correspondences. Finally, the validated correspondences are used to calculate a thin plate spline  [5] for the entire volume.
+
+### Step 2: `CalculateDescriptorsForTileAtIndices`
+
+CalculateDescriptorsForTileAtIndices(sample_num,run_num,start_idx,end_idx)
+
+
+fullfile(params.INPUTDIR,sprintf('sample%dround%d_%s.tif',sample_num,run_num,params.REGISTERCHANNEL));
+
 
 ### Other tools of interest
 ## ExperimentManager.m
