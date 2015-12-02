@@ -10,7 +10,7 @@ Handled in this section:
 <li> Keypoints and feature descriptors are calculated per subvolume </li>
 </ol>
 ***
-Explained in [Step 3 link](https://github.com/dgoodwin208/Registration/wiki/Part-3:-Calculating-Registration)
+Explained in [Part 3](https://github.com/dgoodwin208/Registration/wiki/Part-3:-Calculating-Registration)
 <ol start="4">
 <li> Correspondence calculations per subvolume </li>
 <li> Affine transformation are calculated on random subsets of the correspondences </li>
