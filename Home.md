@@ -38,10 +38,10 @@ Do you have a few dozen experiments and you can't remember which experiment is o
 
 
 ## Acknowledgments and Appreciation
-Ignacio Arganda-Carreras for sharing his wisdom and experience for evaluating tool
-Director Leslie Greengard and the colleagues at [Simons Center for Data Analysis] (https://www.simonsfoundation.org/simons-center-for-data-analysis/) 
-Paul Scovanner for sharing his [3D SIFT code] (http://www.cs.ucf.edu/~pscovann/)
-Yang Yang for sharing his [Thin Plate Spline 3D code] (http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)
-Fitzgerald J Archibald for sharing his [3D interpolation function] (http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m)
+* Ignacio Arganda-Carreras for sharing his wisdom and experience for evaluating tool
+* Director Leslie Greengard and the colleagues at [Simons Center for Data Analysis] (https://www.simonsfoundation.org/simons-center-for-data-analysis/) 
+* Paul Scovanner for sharing his [3D SIFT code] (http://www.cs.ucf.edu/~pscovann/)
+* Yang Yang for sharing his [Thin Plate Spline 3D code] (http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)
+* Fitzgerald J Archibald for sharing his [3D interpolation function] (http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m)
 
 
