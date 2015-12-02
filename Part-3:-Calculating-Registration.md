@@ -29,7 +29,7 @@ With the descriptors calculated by `CalculateDescriptorsForTileAtIndices.m` stor
 
 In a method closely related to [RANSAC](http://dl.acm.org/citation.cfm?id=358692), we calculate many possible affine transforms on subvolumes of the data. These parameters are described in [Part 2](https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data). The script used to calculate these ~50,000 affine transforms is `calc_affine.m`
 
-![test](http://nemanjakovacevic.net/wp-content/uploads/2013/07/placeholder.png "Sample Affine transform of subvolumes")
+![test](https://github.com/dgoodwin208/Registration/blob/master/documentation_imgs/wiki_img_affine.jpg "Sample Affine transform of subvolumes")
 
 These validated correspondences are then saved to a `DATA/OUTPUTDIR/globalkeys_[samplename]round[x].mat` file for quick future loading. Note that the code does not currently ask if you'd like to use previously calculated validations: if you want to recalculate, you must delete this file.
 
@@ -39,7 +39,7 @@ Once there is a set of validated correspondences, we can calculate a Thin Plate 
 
 Interpolation will be necessary as the degree of warping may often mean that the output image does not have a 1-1 pixel map from the warped moving image. To these means, we have used the [`nearestInterp.m`](http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m)
 function written by Fitzgerald J Archibald
-![test](http://nemanjakovacevic.net/wp-content/uploads/2013/07/placeholder.png "Interpolation lines example")
+![test](https://github.com/dgoodwin208/Registration/blob/master/documentation_imgs/wiki_img_whyinterp.jpg "Interpolation lines example")
 
 The entire Thin Plate Spline code is encapsulated in the `TPS3DApply.m` file, and is called at the end of the `registerWithDescriptors.m` file.
 
