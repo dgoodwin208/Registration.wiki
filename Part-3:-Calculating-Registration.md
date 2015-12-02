@@ -24,6 +24,11 @@ Explained in the section below:
 ## Applying a Thin Plate Spline
 TPS3DWarpWhole.m 
 
+Interpolation will be necessary as the degree of warping may often mean that the output image does not have a 1-1 pixel map from the warped moving image. To these means, we have used the [`nearestInterp.m`](http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m)
+function written by Fitzgerald J Archibald
+![test](http://nemanjakovacevic.net/wp-content/uploads/2013/07/placeholder.png "Interpolation lines example")
+
 ## References:
 Used the core code from [TPS3D by Yang Yang](http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)
+
 3D interpolation is done by [`nearestInterp.m`](http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m), written by Fitzgerald J Archibald
