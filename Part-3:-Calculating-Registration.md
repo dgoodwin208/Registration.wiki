@@ -22,7 +22,8 @@ Explained in the section below:
 ## Validating Correspondences via Affine Transformation
 
 ## Applying a Thin Plate Spline
-
+TPS3DWarpWhole.m 
 
 ## References:
 Used the core code from [TPS3D by Yang Yang](http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)
+3D interpolation is done by (`nearestInterp.m`)[http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m], written by Fitzgerald J Archibald
