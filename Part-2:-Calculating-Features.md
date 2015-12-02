@@ -39,21 +39,12 @@ If you call `CalculateDescriptorsForTileAtIndices(x)` it should just work! (wher
 
 If you want to calculate the descriptors on a subset of the subvolumes, either refer to the documentation or the [parallelization section](https://github.com/dgoodwin208/Registration/wiki/Step-2:-Calculating-Registration#parallelization) below. As a benchmark, a sample image of 1000x1000x132 took about 3 hours to complete using the `example_parfor.m` script on a 2012 MacBook Pro with 4 cores and 16GB RAM. 
 
-The primary work is done by `SWITCH_tile_processing.m`. It identifies 
-
-Once you have set up your data in the proper format as described in [Step 1](http://www.google.com), the first computational step to do on the data is to locate and describe "interesting" points in the image. This is done with  the a 3D Harris Corner Detector ([Original paper](http://www.google.com)) and 
-`CalculateDescriptorsForTileAtIndices(run_num,[start_idx,end_idx]) [indicates optional]`
-
-
-
-fullfile(params.INPUTDIR,sprintf('%sround%d_%s.tif',...
-    params.SAMPLE_NAME,run_num,params.REGISTERCHANNEL));
-
+The primary work is done by `SWITCH_tile_processing.m`. It identifies keypoints via `Harris3D.m` and the 3D SIFT descriptors using [Paul Scovanner's 3DSIFT Code](http://www.cs.ucf.edu/~pscovann/).
 
 ## Output
-The descriptors will output a file that is named for the x_y_width_height.mat of the subvolume processed:
-For example: `739-924_1-208.mat`
-Inside this file 
+Because each subsection of the data can take many hours to calculate, `CalculateDescriptorsForTileAtIndices.m` saves the descriptors into the OUTPUT folder in the format of `[y_min]_[y_max]_[x_min]_[x_max].mat of the subvolume processed. 
+For example: `739-924_1-208.mat` could be a bottom left section of some z_stack.
+
 
 ## Parallelization: 
 
