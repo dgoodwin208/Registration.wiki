@@ -1,9 +1,9 @@
 # Welcome to the Registration wiki!
 
-### Introduction
+## Introduction
 This is an open source tool for cellular-scale resolution for multiplexed 3D microscopy. It is a feature-based method, implementing a combination of 3D Harris Corner Detectors for keypoints and a 3D-modification of SIFT by [Scovanner et al, 2012](http://www.cs.ucf.edu/~pscovann/)
 
-### Layout of the software
+## Layout of the software
 Because the size of these 3D datasets can be rather large, this software is presented as a set of scripts that create intermediate files. The default folder structure for this code is:
 
      /Registration/Code/ 
@@ -17,7 +17,7 @@ Each input file is a
 Data format is also important. This module was developed using 3D 16-bit, monochrome stacks. 
 
 
-### Overview of the steps
+## Overview of the steps
 
 The pipeline has six primary components. Each step is explained as a tutorial below.
 
@@ -32,9 +32,10 @@ The pipeline has six primary components. Each step is explained as a tutorial be
 
 
 # Other tools of interest
+
 ## ExperimentManager.m
 Do you have a few dozen experiments and you can't remember which experiment is on which step of processing? Run this and it'll give you a nice little matrix of experiments and each completed steps
 
 
-### Acknowledgments
+## Acknowledgments
 Ignacio 
