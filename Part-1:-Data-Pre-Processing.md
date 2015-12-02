@@ -4,6 +4,11 @@ These MATLAB scripts require 3D monochromatic tifs (both 8-bit and 16-bit should
 
 Note that all the steps below must be done identically to each channel in an experiment. That is, if you crop or rotate one channel's worth of data differently than the others, the code will either crash or give spurious results. But between experiments, the image sizes can be different.
 
+Below is an example array of experiments, showing the roughness of their alignment. (Note that this is a false color given to the dataset just to make them look different)
+
+![overview](https://github.com/dgoodwin208/Registration/blob/master/documentation_imgs/wiki_img_rotcrop.png "Sample array of roughly aligned data sets")
+
+
 ## Placing the Data
 
 Each input grayscale 3D tif for registration should be placed in the following format: 
