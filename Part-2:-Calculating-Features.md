@@ -1,4 +1,4 @@
-# `CalculateDescriptorsForTileAtIndices.m`
+# Calculating Features 
 In the home page we identified six elements to this process. The first two are handled in the [Part 1 link](https://github.com/dgoodwin208/Registration/wiki/Step-1:-Data-Pre-Processing)
 
 1. It is up the user to give a best effort of cropping, zooming and rotating the various experiments by hand, then placing the data into the folder in the right format
