@@ -6,8 +6,8 @@ In the home page we identified six elements to this process. The first step is d
 ***
 Handled in this section:
 <ol start="2">
-<li> [The images volume is partitioned into subvolumes for parallelization and robustness checking in later steps.](https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data) </li>
-<li> [Keypoints and feature descriptors are calculated per subvolume](https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-4-calculating-keypoints-and-descriptors) </li>
+<li> <a href="https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data">The images volume is partitioned into subvolumes for parallelization and robustness checking in later steps.] </a></li>
+<li> <a href="https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-4-calculating-keypoints-and-descriptors"> Keypoints and feature descriptors are calculated per subvolume] </a></li>
 </ol>
 ***
 Explained in [Part 3](https://github.com/dgoodwin208/Registration/wiki/Part-3:-Calculating-Registration)
