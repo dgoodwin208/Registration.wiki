@@ -12,7 +12,17 @@ Handled in [Part 2](https://github.com/dgoodwin208/Registration/wiki/Part-2:-Cal
 ***
 Explained in the section below:
 <ol start="4">
-<li> Correspondence calculations per subvolume </li>
-<li> Affine transformation are calculated on random subsets of the correspondences </li>
-<li> Non-linear transform applied across the entire sample using the validated correspondences </li>
+<li> <a href="https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data">Correspondence calculations per subvolume</a> </li>
+<li> <a href="https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data">Affine transformation are calculated on random subsets of the correspondences </a></li>
+<li> <a href="https://github.com/dgoodwin208/Registration/wiki/Part-2:-Calculating-Features#step-3-partitioning-the-data">Non-linear transform applied across the entire sample using the validated correspondences </a> </li>
 </ol>
+
+## Calculating Correspondences
+
+## Validating Correspondences via Affine Transformation
+
+## Applying a Thin Plate Spline
+
+
+## References:
+Used the core code from [TPS3D by Yang Yang](http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)
