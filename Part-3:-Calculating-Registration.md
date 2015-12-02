@@ -38,7 +38,8 @@ These validated correspondences are then saved to a `DATA/OUTPUTDIR/globalkeys_[
 Once there is a set of validated correspondences, we can calculate a Thin Plate Spline ([wikipedia] (https://en.wikipedia.org/wiki/Thin_plate_spline), [original paper](http://user.engineering.uiowa.edu/~aip/papers/bookstein-89.pdf)) using the `TPS3D.m` script written by Yang Yang ([link](http://www.mathworks.com/matlabcentral/fileexchange/47409-glmdtps-registration-method/content/GLMD_Demo/src/TPS3D.m)). Calculation of the TPS can be computationally intensive, on the order of hours, and so there is verbose output of a rough estimate of remaining time left in the calculation.
 
 Interpolation will be necessary as the degree of warping may often mean that the output image does not have a 1-1 pixel map from the warped moving image. To these means, we have used the [`nearestInterp.m`](http://www.mathworks.com/matlabcentral/fileexchange/24315-warping-using-thin-plate-splines/content/tpsWarp/nearestInterp.m)
-function written by Fitzgerald J Archibald
+function written by Fitzgerald J Archibald. For reference, the image below is an artifact that arises in the output image before interpolation is applied. After interpolation there is no noticeable artifact except in the case of extreme and erroneous warping.
+
 ![test](https://github.com/dgoodwin208/Registration/blob/master/documentation_imgs/wiki_img_whyinterp.jpg "Interpolation lines example")
 
 The entire Thin Plate Spline code is encapsulated in the `TPS3DApply.m` file, and is called at the end of the `registerWithDescriptors.m` file.
