@@ -24,11 +24,9 @@ The other reason is that it assumes the file format above, and makes sure that a
 
 ## Rotating
 
-We suggest using `FIJI Image > Transform > Rotate ` 
+We suggest using `FIJI Image > Transform > Rotate` for rough alignments by eye. The line tool can be useful to get readings for distinctive angles to help you calculate the exact of amount of XY rotation.
 
-![test](http://nemanjakovacevic.net/wp-content/uploads/2013/07/placeholder.png "Using FIJI lines to get best angle to rotate object")
-
-**One thing to note** is that while there is some rotation and zoom robustness in this method, flipped Z dimensions can prevent a good registration. As it is surprisingly easy to accidentally flip a sample, it is strongly advised to visually inspect each experiment beforehand.
+**One thing to note** is that while there is some rotation and zoom robustness in this method, flipped Z dimensions can prevent a good registration. As it is surprisingly easy to accidentally flip a sample, it is strongly advised to visually inspect the Z-stack each experiment beforehand.
 
 
 
