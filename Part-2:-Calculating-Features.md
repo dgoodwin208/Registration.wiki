@@ -19,6 +19,8 @@ Explained in [Step 3 link](https://github.com/dgoodwin208/Registration/wiki/Part
 
 ## Step 3: Partitioning the Data
 
+This is automatically part of the `CalculateDescriptorsForTileAtIndices.m` function, but describing it in detail for description of the method.
+
 The code in this repository treats subvolumes independently until the final step of calculating the Thin Plate Spline. This is done both for parallelization (explained [below](https://github.com/dgoodwin208/Registration/wiki/Step-2:-Calculating-Registration#parallelization) ) and for calculating affine transforms to validate quality of keypoint correspondences.
  
 The uniform partitions are defined in `loadExperimentParams.m` in two sets as `params.COLS_DESC` and `params.COLS_TFORM`. The `DESC` variables This allows the user to change the number of pieces under which the descriptors are calculated to vary the parallelism, and the `TFORM` variables are used to vary the resolution of the affine transforms. That is, if the `TFORM` parameters are too course, it might not be possible to find suitable affine transforms and so many legitimate point correspondences may be erroneously thrown out. Alternatively, if the user sets the `TFORM` params too fine, there might not be enough keypoints to properly assess good correspondences.
