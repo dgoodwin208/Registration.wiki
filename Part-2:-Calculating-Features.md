@@ -1,4 +1,4 @@
-# Running `CalculateDescriptorsForTileAtIndices.m`
+# `CalculateDescriptorsForTileAtIndices.m`
 In the home page we identified six elements to this process. The first two are handled in the [Part 1 link](https://github.com/dgoodwin208/Registration/wiki/Step-1:-Data-Pre-Processing)
 
 1. It is up the user to give a best effort of cropping, zooming and rotating the various experiments by hand, then placing the data into the folder in the right format
@@ -10,7 +10,7 @@ Handled in this section:
 <li> Keypoints and feature descriptors are calculated per subvolume </li>
 </ol>
 ***
-Explained in [Step 3 link](https://github.com/dgoodwin208/Registration/wiki/Step-1:-Data-Pre-Processing)
+Explained in [Step 3 link](https://github.com/dgoodwin208/Registration/wiki/Part-3:-Calculating-Registration)
 <ol start="4">
 <li> Correspondence calculations per subvolume </li>
 <li> Affine transformation are calculated on random subsets of the correspondences </li>
@@ -35,10 +35,11 @@ params.COLS_TFORM = 5;
 ```
 ## Step 4: Calculating Keypoints and Descriptors
 
-If you call `CalculateDescriptorsForTileAtIndices(x)` it should just work! (where _x_ is the index of the particular experiment you want to process).  
+If you call `CalculateDescriptorsForTileAtIndices(x)` it should just work! (where _x_ is the index of the particular experiment you want to process). This calculates the 3D Harris Corner keypoints and the 3D SIFT Descriptors for experiment _x_'s fluorescence channel, as specified by `params.REGISTERCHANNEL`.
 
-If you want to calculate the descriptors on a subset of the subvolumes, either refer to the documentation or the [parallelization section](https://github.com/dgoodwin208/Registration/wiki/Step-2:-Calculating-Registration#parallelization) below.
+If you want to calculate the descriptors on a subset of the subvolumes, either refer to the documentation or the [parallelization section](https://github.com/dgoodwin208/Registration/wiki/Step-2:-Calculating-Registration#parallelization) below. As a benchmark, a sample image of 1000x1000x132 took about 3 hours to complete using the `example_parfor.m` script on a 2012 MacBook Pro with 4 cores and 16GB RAM. 
 
+The primary work is done by `SWITCH_tile_processing.m`. It identifies 
 
 Once you have set up your data in the proper format as described in [Step 1](http://www.google.com), the first computational step to do on the data is to locate and describe "interesting" points in the image. This is done with  the a 3D Harris Corner Detector ([Original paper](http://www.google.com)) and 
 `CalculateDescriptorsForTileAtIndices(run_num,[start_idx,end_idx]) [indicates optional]`
