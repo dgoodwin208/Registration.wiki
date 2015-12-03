@@ -19,7 +19,7 @@ Data format is also important. This module was developed using 3D 16-bit, monoch
 
 ## Overview of the steps
 
-The pipeline has six primary components. Each step is explained as a tutorial below.
+The pipeline has six primary components that are encapsulated in two scripts. Each step is covered in the Parts 1-3 pages in the Wiki.
 
 1. It is up the user to give a best effort of cropping, zooming and rotating the various experiments by hand, then placing the data into the folder in the right format
 2. The images volume is partitioned into subvolumes for parallelization and robustness checking in later steps. 
