@@ -28,15 +28,6 @@ The pipeline has six primary components that are encapsulated in two scripts. Ea
 5. Affine transformation are calculated on random subsets of the correspondences
 6. Non-linear transform applied across the entire sample using the validated correspondences
 
-
-
-
-# Other tools of interest
-
-## ExperimentManager.m
-Do you have a few dozen experiments and you can't remember which experiment is on which step of processing? Run this and it'll give you a nice little matrix of experiments and each completed steps
-
-
 ## Authorship
 The algorithm was developed through collaboration between [Chung lab] (http://www.chunglab.org) at MIT, Simons Center for Data Analysis and the Seung lab at Princeton University. 
 Detailed experimental protocols and resources regarding the method are available through (www.chunglabresources.org)
