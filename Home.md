@@ -35,6 +35,7 @@ The pipeline has six primary components that are encapsulated in two scripts. Ea
 
 ## Authorship
 ["Simple, scalable proteomic imaging for high-dimensional profiling of intact systems"] (http://www.google.com)
+
 Evan Murray, Jae Hun Cho, Daniel Goodwin, Taeyun Ku, Justin Swaney, Sung-Yon Kim, Heejin Choi Jeong-Yoon Park, Austin Hubbert, Meg McCue, Sara Vassallo Naveed Bakh, Matthew P. Frosch, Van J. Wedeen, Sebastian Seung and Kwanghun Chung
 
 Published in Cell, December 2015
