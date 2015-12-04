@@ -1,5 +1,5 @@
 ## Introduction to the Registration wiki
-This is an open source tool for cellular-scale registartion for multiplexed 3D microscopy experiments as seen in _"Simple, scalable proteomic imaging for high-dimensional profiling of intact systems"_ [Murray at al 2015 in Cell](http://www.google.com). 
+This is an open source tool for cellular-scale registartion for multiplexed 3D microscopy experiments as seen in _"Simple, scalable proteomic imaging for high-dimensional profiling of intact systems"_ [Murray at al 2015 in Cell](http://www.sciencedirect.com/science/article/pii/S0092867415015056). 
 
 This is a feature-based method, implementing a combination of 3D Harris Corner Detectors for keypoints and a 3D-modification of SIFT by [Scovanner et al, 2012](http://www.cs.ucf.edu/~pscovann/). The final warping is done with a thin plate spline, allowing for subtle corrections in a tissue's morphological change across multiple experiments.
 
@@ -34,7 +34,7 @@ The pipeline has six primary components that are encapsulated in two scripts. Ea
 6. Non-linear transform applied across the entire sample using the validated correspondences
 
 ## Authorship
-["Simple, scalable proteomic imaging for high-dimensional profiling of intact systems"] (http://www.google.com)
+["Simple, scalable proteomic imaging for high-dimensional profiling of intact systems"] (http://www.sciencedirect.com/science/article/pii/S0092867415015056)
 
 Evan Murray, Jae Hun Cho, Daniel Goodwin, Taeyun Ku, Justin Swaney, Sung-Yon Kim, Heejin Choi Jeong-Yoon Park, Austin Hubbert, Meg McCue, Sara Vassallo Naveed Bakh, Matthew P. Frosch, Van J. Wedeen, Sebastian Seung and Kwanghun Chung
 
