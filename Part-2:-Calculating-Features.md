@@ -28,7 +28,7 @@ The code in this repository treats subvolumes independently until the final step
  
 The uniform partitions are defined in `loadExperimentParams.m` in two sets as `params.COLS_DESC` and `params.COLS_TFORM`. The `DESC` variables This allows the user to change the number of pieces under which the descriptors are calculated to vary the parallelism, and the `TFORM` variables are used to vary the resolution of the affine transforms. That is, if the `TFORM` parameters are too course, it might not be possible to find suitable affine transforms and so many legitimate point correspondences may be erroneously thrown out. Alternatively, if the user sets the `TFORM` params too fine, there might not be enough keypoints to properly assess good correspondences.
 
-By default, the values in `loadExperimentParams.m` are set as the following, which worked fine for the images in [Murray et al 2015](http://www.google.com). These images were on the order of 4000x3000x100 voxels.
+By default, the values in `loadExperimentParams.m` are set as the following, which worked fine for the images in [Murray et al 2015](http://www.sciencedirect.com/science/article/pii/S0092867415015056). These images were on the order of 4000x3000x100 voxels.
 
 ```matlab
 %how many subsections to calculate the descriptors?
