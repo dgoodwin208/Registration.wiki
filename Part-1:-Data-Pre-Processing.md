@@ -15,7 +15,7 @@ Each input grayscale 3D tif for registration should be placed in the following f
 
 `DATA/[samplename]round[number]_[channelname].tif`
 
-So in the example of our experiments in [`Murray et al 2015`](http://www.google.com), our files for the 18th round of fluorescence image like `DATA/input/sample7round18_Lectin.tif`, `DATA/input/sample7round18_DAPI.tif` and `DATA/input/sample7round18_Data.tif`. In this case, the structure of our experiments was Lectin for the common registration channel, DAPI channel for the quantification of registration quality, and 'Data' for stains such as PV, VIP, NPY, etc..
+So in the example of our experiments in [`Murray et al 2015`](http://www.sciencedirect.com/science/article/pii/S0092867415015056), our files for the 18th round of fluorescence image like `DATA/input/sample7round18_Lectin.tif`, `DATA/input/sample7round18_DAPI.tif` and `DATA/input/sample7round18_Data.tif`. In this case, the structure of our experiments was Lectin for the common registration channel, DAPI channel for the quantification of registration quality, and 'Data' for stains such as PV, VIP, NPY, etc..
 
 ## Cropping
 
